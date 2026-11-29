@@ -148,6 +148,22 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px}
 footer a{color:var(--fg-2)}
 footer a:hover{color:var(--gold)}
 
+.ios-badge{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;font-family:var(--pixel);font-size:15px;border:2px dashed var(--gold);color:var(--gold);background:rgba(23,16,33,.85)}
+.ios-badge svg{width:22px;height:22px}
+a.ios-badge{text-decoration:none;border-style:solid;transition:filter .15s}
+a.ios-badge:hover{filter:brightness(1.15)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px 20px;min-width:0}
+.card h3{font-family:var(--pixel);font-size:18px;color:var(--gold);margin-bottom:6px}
+.card p,.card li{font-size:14px;color:var(--fg-2)}
+.card ul{margin:0;padding-left:1.2em}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--panel);border:1px solid var(--line);padding:14px 18px}
+.faq summary{cursor:pointer;font-family:var(--pixel);font-size:16px}
+.faq details p{margin-top:10px;font-size:14px;color:var(--fg-2)}
+.contact{display:grid;gap:10px;font-size:15px}
+.contact a{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -160,7 +176,8 @@ footer a:hover{color:var(--gold)}
       <a href="#loop">遊び方</a>
       <a href="#screens">スクリーンショット</a>
       <a href="#buy">購入</a>
-      <a href="ios/">iOS</a>
+      <a href="#mobile">スマホ版</a>
+      <a href="#faq">よくある質問</a>
     </nav>
   </div>
 </header>
@@ -173,7 +190,7 @@ footer a:hover{color:var(--gold)}
   <div class="wrap inner">
     <h1 class="tagline">だれも、帰すな。</h1>
     <p class="lead">勇者を倒す側になる、逆ローグライク。街にうわさを流して獲物を選び、洞窟に手下と罠を並べて迎え撃て。魔王の間までたどり着いた者は、魔王であるあなたが自分の手で倒す。</p>
-    <div class="badges"><span class="now">早期アクセス配信中</span><span>Windows（Steam）</span><span>Android（Google Play）</span><a class="ios" href="ios/">iOS（App Store）</a><span>10言語対応</span></div>
+    <div class="badges"><span class="now">早期アクセス配信中</span><span>Windows（Steam）</span><span>Android（Google Play）</span><a class="ios" href="https://apps.apple.com/jp/app/no-one-came-back/id6835799273" target="_blank" rel="noopener">iOS（App Store）</a><span>10言語対応</span></div>
     <div class="ctas">
       <a class="btn steam" href="https://store.steampowered.com/app/5404030/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.96 9.1l5.36 2.22a2.8 2.8 0 0 1 1.6-.5h.15l2.39-3.46v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.4 2.43v.13a2.85 2.85 0 0 1-5.65.53L2.4 14.6A10 10 0 1 0 12 2Zm-4.3 15.2-1.23-.5a2.13 2.13 0 1 0 1.17-2.92l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.53-7.6a2.53 2.53 0 1 0-2.53 2.53 2.53 2.53 0 0 0 2.53-2.53Zm-4.42 0a1.9 1.9 0 1 1 1.9 1.9 1.9 1.9 0 0 1-1.9-1.9Z"/></svg>
@@ -278,12 +295,66 @@ footer a:hover{color:var(--gold)}
         <dt>タイトル</dt><dd>No One Came Back</dd>
         <dt>ジャンル</dt><dd>逆ローグライク／ストラテジー</dd>
         <dt>配信開始</dt><dd>2026年11月6日（早期アクセス）</dd>
-        <dt>価格</dt><dd>980円（Steam・Google Play）</dd>
-        <dt>対応機種</dt><dd>Windows（Steam）、Android（Google Play）。iOS（<a href="https://apps.apple.com/jp/app/no-one-came-back/id6835799273" target="_blank" rel="noopener">App Store</a>）。<a href="ios/">iOS 版について</a></dd>
+        <dt>価格</dt><dd>980円（Steam・Google Play・App Store。スマホ版は買い切りで、アプリ内課金・広告なし）</dd>
+        <dt>対応機種</dt><dd>Windows（Steam）、Android（Google Play）。iOS・iPadOS（<a href="https://apps.apple.com/jp/app/no-one-came-back/id6835799273" target="_blank" rel="noopener">App Store</a>）</dd>
         <dt>プレイ人数</dt><dd>1人</dd>
         <dt>操作</dt><dd>マウスとキーボード（スマホ版はタッチ）</dd>
         <dt>開発・販売</dt><dd>Impressa Entertainment, Inc.</dd>
       </dl>
+    </div>
+  </div>
+</section>
+
+<section id="mobile">
+  <div class="wrap">
+    <div class="eyebrow">MOBILE</div>
+    <h2>スマホ版（iPhone・iPad・Android）</h2>
+    <div class="two">
+      <div class="card">
+        <h3>中身は Steam 版と同じ</h3>
+        <ul>
+          <li>PLAY（襲撃7回）・100モード・デイリーチャレンジ</li>
+          <li>手下33種、侵入者25種、魔法・罠・遺物・イベント</li>
+          <li>10言語に対応</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>タッチで遊ぶ</h3>
+        <ul>
+          <li>手下や罠の配置、召喚、魔王の間での戦いまで、すべてタッチ操作で遊べる</li>
+          <li>スマホの画面に合わせた表示</li>
+          <li>スマホ版では「終了」ボタンとウィンドウ設定はありません</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stores">
+      <a class="btn steam" href="https://apps.apple.com/jp/app/no-one-came-back/id6835799273" target="_blank" rel="noopener">App Store（iPhone・iPad）</a>
+      <a class="btn play" href="https://play.google.com/store/apps/details?id=com.impressa.noonecameback" target="_blank" rel="noopener">Google Play（Android）</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details><summary>セーブデータはどこに保存されますか？</summary><p>遊んでいる端末の中に保存されます。途中でやめても、次に起動したときに続きから遊べます。Steam 版は Steam クラウドにも保存されます。スマホ版はアプリを削除するとセーブデータも消えます。</p></details>
+      <details><summary>Steam・iPhone・Android でデータを共有できますか？</summary><p>できません。ストアごとに別のデータになります。</p></details>
+      <details><summary>個人情報を集めていますか？</summary><p>アカウント登録はなく、名前やメールアドレスを集めることはありません。詳しくは <a href="../privacy/noonecameback.html">プライバシーポリシー</a> をご覧ください。</p></details>
+      <details><summary>不具合を見つけたときは？</summary><p>下のサポート窓口へ、端末の機種名・OS のバージョン・起きたことを書いて送ってください。画面の写真があると助かります。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="wrap">
+    <div class="eyebrow">SUPPORT</div>
+    <h2>サポート</h2>
+    <div class="contact">
+      <p>メール：<a href="mailto:impressa.entertainment@gmail.com">impressa.entertainment@gmail.com</a></p>
+      <p>掲示板：<a href="https://steamcommunity.com/app/5404030/discussions/" target="_blank" rel="noopener">Steam コミュニティ</a>（ご意見・バランスの感想も受け付けています）</p>
+      <p>開発・販売：Impressa Entertainment, Inc.</p>
     </div>
   </div>
 </section>
