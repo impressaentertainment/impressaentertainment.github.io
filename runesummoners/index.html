@@ -180,15 +180,15 @@ footer a:hover{color:var(--gold-2)}
     <p class="sub">ふつうの召喚に加えて、条件を満たすと使える強力な手が3つ。どれをいつ切るかが勝負の分かれ目になる。</p>
     <div class="rites">
       <article class="rite">
-        <button type="button" data-shot="1" aria-label="秘術召喚の画面を拡大"><img src="media/ss2_s.jpg" alt="「効果発動！」の文字とともに、眷属の騎士団長の秘術召喚の効果が表示されている" loading="lazy" width="640" height="360"></button>
+        <button type="button" data-full="media/rite_arcane.jpg" aria-label="秘術召喚の画面を拡大"><img src="media/rite_arcane_s.jpg" alt="「効果発動！」の文字とともに、眷属の騎士団長の秘術召喚の効果が表示されている" loading="lazy" width="640" height="360"></button>
         <div class="txt"><h3>秘術召喚</h3><p>命などを払い、召喚の回数を使わずに手札から魂を呼び出す。足りない一手を、代償で埋める。</p></div>
       </article>
       <article class="rite">
-        <button type="button" data-shot="3" aria-label="双星召喚の画面を拡大"><img src="media/ss4_s.jpg" alt="「双星召喚」の文字とともに、素材2体から天嵐竜王ヴェントが現れる" loading="lazy" width="640" height="360"></button>
+        <button type="button" data-full="media/rite_duo.jpg" aria-label="双星召喚の画面を拡大"><img src="media/rite_duo_s.jpg" alt="「双星召喚」の文字とともに、素材2体から天嵐竜王ヴェントが現れる" loading="lazy" width="640" height="360"></button>
         <div class="txt"><h3>双星召喚</h3><p>指定された属性や名前の魂を素材にして、星界から大型の魂を呼ぶ。デッキの切り札になる一枚。</p></div>
       </article>
       <article class="rite">
-        <button type="button" data-shot="2" aria-label="覚醒の画面を拡大"><img src="media/ss3_s.jpg" alt="「覚醒 真なる目覚め」の文字とともに、眷属の騎士団長が覚醒する" loading="lazy" width="640" height="360"></button>
+        <button type="button" data-shot="4" aria-label="覚醒の画面を拡大"><img src="media/shot5_s.jpg" alt="「時空支配」の文字とともに、時の竜帝クロノスが大時計の前で覚醒する" loading="lazy" width="640" height="360"></button>
         <div class="txt"><h3>覚醒</h3><p>すべての魂が持つ、もう一つの姿。1試合に1回だけ、召喚したターンからでも使える。</p></div>
       </article>
     </div>
@@ -200,7 +200,7 @@ footer a:hover{color:var(--gold-2)}
     <div class="eyebrow">CARD MAKER</div>
     <h2>自分だけのカードを作る</h2>
     <div class="maker">
-      <button type="button" data-shot="5" aria-label="カード作りの画面を拡大"><img src="media/ss6_s.jpg" alt="カード作りの画面。絵・名前・属性・レアリティ・武力・守護力・効果・覚醒の技名を決めている" loading="lazy" width="640" height="360"></button>
+      <button type="button" data-shot="0" aria-label="カード作りの画面を拡大"><img src="media/shot1_s.jpg" alt="カード作りの画面。絵・名前・召喚の動画・覚醒の技名・召喚時の声を決めている" loading="lazy" width="640" height="360"></button>
       <ul>
         <li><b>絵・名前・効果を決める</b><span>好きな絵を入れ、効果を組み合わせる。強い効果ほどポイントを使うので、何を盛るかを選ぶことになる。</span></li>
         <li><b>声と動画を付ける</b><span>召喚・攻撃・覚醒などのタイミングに、録音した声や短い動画を付けられる。動画は背景を抜くこともできる。</span></li>
@@ -289,31 +289,33 @@ footer a:hover{color:var(--gold-2)}
 <script>
 (function(){
   var shots=[
-    'バトル。相手の場に魂が5体並ぶ',
-    '効果発動のカットイン',
-    '覚醒のカットイン',
-    '双星召喚のカットイン',
-    'バトル。場に魂がずらりと並ぶ',
-    'カード作りの画面',
-    'コレクション・デッキの画面',
-    '対戦相手を選ぶ画面'
+    'カード作りの画面。召喚の動画や声を付けられる',
+    'カードの詳細。時の竜帝クロノス',
+    '召喚の動画。氷結の魔導師グラシア',
+    'バトル。時の竜帝クロノスで攻撃',
+    '覚醒。時の竜帝クロノスの「時空支配」',
+    'とどめの一撃',
+    '勝利の画面。MVP は時の竜帝クロノス',
+    'パックから出た UR。冥府の魔王ゼノス'
   ];
   var g=document.getElementById('gallery');
   shots.forEach(function(alt,i){
     var b=document.createElement('button');b.type='button';b.dataset.shot=i;b.setAttribute('aria-label',alt+'を拡大');
-    var im=document.createElement('img');im.src='media/ss'+(i+1)+'_s.jpg';im.alt=alt;im.loading='lazy';im.width=640;im.height=360;
+    var im=document.createElement('img');im.src='media/shot'+(i+1)+'_s.jpg';im.alt=alt;im.loading='lazy';im.width=640;im.height=360;
     b.appendChild(im);g.appendChild(b);
   });
   var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),cur=0,last=null;
-  function show(i){cur=(i+shots.length)%shots.length;lbImg.src='media/ss'+(cur+1)+'.jpg';lbImg.alt=shots[cur];}
-  function open(i,from){last=from;show(i);lb.hidden=false;document.getElementById('lbClose').focus();}
+  function show(i){cur=(i+shots.length)%shots.length;lbImg.src='media/shot'+(cur+1)+'.jpg';lbImg.alt=shots[cur];}
+  function nav(on){document.getElementById('lbPrev').hidden=!on;document.getElementById('lbNext').hidden=!on;}
+  function open(i,from){last=from;nav(true);show(i);lb.hidden=false;document.getElementById('lbClose').focus();}
+  function openOne(src,alt,from){last=from;nav(false);lbImg.src=src;lbImg.alt=alt;lb.hidden=false;document.getElementById('lbClose').focus();}
   function close(){lb.hidden=true;lbImg.removeAttribute('src');if(last)last.focus();}
-  document.addEventListener('click',function(e){var b=e.target.closest('[data-shot]');if(b)open(+b.dataset.shot,b);});
+  document.addEventListener('click',function(e){var f=e.target.closest('[data-full]');if(f){var fi=f.querySelector('img');openOne(f.dataset.full,fi?fi.alt:'',f);return;}var b=e.target.closest('[data-shot]');if(b)open(+b.dataset.shot,b);});
   document.getElementById('lbClose').onclick=close;
   document.getElementById('lbPrev').onclick=function(){show(cur-1);};
   document.getElementById('lbNext').onclick=function(){show(cur+1);};
   lb.addEventListener('click',function(e){if(e.target===lb)close();});
-  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(document.getElementById('lbPrev').hidden)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
 })();
 </script>
 </body>
