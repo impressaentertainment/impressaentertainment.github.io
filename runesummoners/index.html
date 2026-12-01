@@ -80,6 +80,8 @@ section{padding-block:76px;border-bottom:1px solid var(--line)}
 h2{font-family:var(--serif);font-size:clamp(24px,3.4vw,34px);letter-spacing:.06em;margin-bottom:30px}
 .sub{color:var(--fg-2);max-width:40em;margin:-14px 0 30px}
 
+/* trailer */
+.trailer video{width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--line);display:block}
 /* summon methods */
 .rites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media (max-width:860px){.rites{grid-template-columns:1fr}}
@@ -153,6 +155,7 @@ footer a:hover{color:var(--gold-2)}
     <a class="home" href="../"><img src="../logo.png" alt="Impressa Entertainment"></a>
     <div class="right">
       <nav>
+      <a href="#trailer">予告編</a>
       <a href="#summon">バトル</a>
       <a href="#maker">カード作り</a>
       <a href="#modes">遊び方</a>
@@ -181,6 +184,16 @@ footer a:hover{color:var(--gold-2)}
 </div>
 
 <main>
+<section id="trailer" class="trailer">
+  <div class="wrap">
+    <div class="eyebrow">TRAILER</div>
+    <h2>ゲームプレイ予告編</h2>
+    <video controls playsinline preload="none" poster="media/pv_poster.jpg" aria-label="Rune Summoners ゲームプレイ予告編（日本語）">
+      <source src="media/pv_ja.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
 <section id="summon">
   <div class="wrap">
     <div class="eyebrow">BATTLE SYSTEM</div>
