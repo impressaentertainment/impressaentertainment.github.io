@@ -147,7 +147,7 @@ footer a:hover{color:var(--gold-2)}
   <div class="wrap">
     <a class="home" href="../"><img src="../logo.png" alt="Impressa Entertainment"></a>
     <nav>
-      <a href="#summon">召喚</a>
+      <a href="#summon">バトル</a>
       <a href="#maker">カード作り</a>
       <a href="#modes">遊び方</a>
       <a href="#screens">スクリーンショット</a>
@@ -157,11 +157,11 @@ footer a:hover{color:var(--gold-2)}
 </header>
 
 <div class="hero">
-  <div class="art"><img src="media/hero.jpg" alt="森の魔女、紅蓮の騎士、嵐の竜騎士、魔王など、ゲームに登場する召喚士たちが並ぶキービジュアル" width="1920" height="620"></div>
+  <div class="art"><img src="media/hero.jpg" alt="森の魔女、紅蓮の騎士、嵐の竜騎士、魔王など、ゲームに登場する相手たちが並ぶキービジュアル" width="1920" height="620"></div>
   <div class="wrap inner">
     <img class="logo" src="media/logo.png" alt="Rune Summoners — ルーンサモナーズ" width="900" height="365">
     <h1 class="tagline">魂を喚べ。カードを、創れ。</h1>
-    <p class="lead">魂を召喚して戦う、ダークファンタジーのカードバトル。秘術召喚・双星召喚・覚醒で一気に盤面をひっくり返す。絵も声も動画も、自分で入れたカードでデッキを組める。</p>
+    <p class="lead">魂を召喚して戦う、ダークファンタジーのカードバトル。呪文・覚醒・双星で一気に盤面をひっくり返す。絵も声も動画も、自分で入れたカードでデッキを組める。</p>
     <div class="badges"><span class="now">Steam 近日登場</span><span>基本プレイ無料</span><span>Windows・Mac</span><span>iOS・Android 準備中</span><span>10言語対応</span></div>
     <div class="ctas">
       <a class="btn" href="https://store.steampowered.com/app/5560850/" target="_blank" rel="noopener">
@@ -175,21 +175,33 @@ footer a:hover{color:var(--gold-2)}
 <main>
 <section id="summon">
   <div class="wrap">
-    <div class="eyebrow">SUMMONING</div>
-    <h2>3つの切り札</h2>
-    <p class="sub">ふつうの召喚に加えて、条件を満たすと使える強力な手が3つ。どれをいつ切るかが勝負の分かれ目になる。</p>
+    <div class="eyebrow">BATTLE SYSTEM</div>
+    <h2>バトルのしくみ</h2>
+    <p class="sub">魂を召喚して攻撃し、相手のライフを0にしたら勝ち。呪文・覚醒・双星をどこで切るかが勝負の分かれ目になる。</p>
     <div class="rites">
       <article class="rite">
-        <button type="button" data-full="media/rite_arcane.jpg" aria-label="秘術召喚の画面を拡大"><img src="media/rite_arcane_s.jpg" alt="「効果発動！」の文字とともに、眷属の騎士団長の秘術召喚の効果が表示されている" loading="lazy" width="640" height="360"></button>
-        <div class="txt"><h3>秘術召喚</h3><p>命などを払い、召喚の回数を使わずに手札から魂を呼び出す。足りない一手を、代償で埋める。</p></div>
+        <button type="button" data-full="media/sys_attack.jpg" aria-label="攻撃の画面を拡大"><img src="media/sys_attack_s.jpg" alt="時の竜帝クロノスが氷結の魔導師グラシアに攻撃し、剣3000と盾2400をくらべている" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>召喚して、攻撃する</h3><p>魂を召喚して攻撃。攻撃した魂の剣の数字と、相手の魂の剣か盾の数字（構えで決まる）をくらべる。守りの構えなら、やられてもライフは減らない。</p></div>
       </article>
       <article class="rite">
-        <button type="button" data-full="media/rite_duo.jpg" aria-label="双星召喚の画面を拡大"><img src="media/rite_duo_s.jpg" alt="「双星召喚」の文字とともに、素材2体から天嵐竜王ヴェントが現れる" loading="lazy" width="640" height="360"></button>
-        <div class="txt"><h3>双星召喚</h3><p>指定された属性や名前の魂を素材にして、星界から大型の魂を呼ぶ。デッキの切り札になる一枚。</p></div>
+        <button type="button" data-full="media/sys_effect.jpg" aria-label="効果の画面を拡大"><img src="media/sys_effect_s.jpg" alt="「効果発動」の帯とともに、時の竜帝クロノスの効果の文が出ている" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>魂の効果</h3><p>召喚したとき・倒されたときなど、きっかけごとに魂の効果が出る。効果の文の頭のアイコンで、いつ出るかがひと目でわかる。</p></div>
       </article>
       <article class="rite">
-        <button type="button" data-shot="4" aria-label="覚醒の画面を拡大"><img src="media/shot5_s.jpg" alt="「時空支配」の文字とともに、時の竜帝クロノスが大時計の前で覚醒する" loading="lazy" width="640" height="360"></button>
-        <div class="txt"><h3>覚醒</h3><p>すべての魂が持つ、もう一つの姿。1試合に1回だけ、召喚したターンからでも使える。</p></div>
+        <button type="button" data-full="media/sys_spell.jpg" aria-label="呪文の画面を拡大"><img src="media/sys_spell_s.jpg" alt="相手の呪文「氷晶の招来」が場の横に大きく出ている" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>呪文と打ち消し</h3><p>呪文は使うとすぐ効果が出るカード。相手のターンにも使える。相手の攻撃や効果を打ち消すカードもある。</p></div>
+      </article>
+      <article class="rite">
+        <button type="button" data-full="media/shot5.jpg" aria-label="覚醒の画面を拡大"><img src="media/shot5_s.jpg" alt="「時空支配」の文字とともに、時の竜帝クロノスが大時計の前で覚醒する" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>覚醒</h3><p>すべての魂が持つ、もう一つの姿。1ゲームに1回、召喚したターンからでも使え、剣と盾の数字が+500になる。</p></div>
+      </article>
+      <article class="rite">
+        <button type="button" data-full="media/sys_deck.jpg" aria-label="デッキを組むの画面を拡大"><img src="media/sys_deck_s.jpg" alt="デッキを組む画面。デッキ30枚と星界5枚のカードが並ぶ" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>進化と双星</h3><p>☆の魂は場の魂1体、☆☆は2体をもとに出す（進化）。双星は決まった2体を合わせて出す強い魂で、山札とは別の「星界」に入れておく。</p></div>
+      </article>
+      <article class="rite">
+        <button type="button" data-full="media/sys_ability.jpg" aria-label="プレイヤー能力の画面を拡大"><img src="media/sys_ability_s.jpg" alt="バトルの始めに、プレイヤー能力「運命の引き直し」が大きく出ている" loading="lazy" width="640" height="360"></button>
+        <div class="txt"><h3>プレイヤー能力</h3><p>デッキごとに1つ選ぶ、バトル中ずっと効く力。一人でバトルで相手を倒すと、その相手の能力が手に入る。</p></div>
       </article>
     </div>
   </div>
@@ -216,9 +228,9 @@ footer a:hover{color:var(--gold-2)}
     <div class="eyebrow">MODES</div>
     <h2>遊び方</h2>
     <div class="modes">
-      <div class="mode"><h3>一人でバトル</h3><p>森の魔女、紅蓮の騎士、魔王などの召喚士に挑む。倒した相手のデッキは、カードを持っていなくてもレンタルで使える。</p></div>
-      <div class="mode"><h3>イベントバトル</h3><p>ルールは週替わり、相手は毎日交代。「公式カードだけ」「タッグ戦」「魂だけのデッキ」「命20000」など。</p></div>
-      <div class="mode"><h3>オンライン対戦</h3><p>ほかのプレイヤーとリアルタイムで対戦。</p></div>
+      <div class="mode"><h3>一人でバトル</h3><p>森の魔女、紅蓮の騎士、魔王などの相手に挑む。倒した相手のデッキは、カードを持っていなくてもレンタルで使える。</p></div>
+      <div class="mode"><h3>イベントバトル</h3><p>ルールは週替わり、相手は毎日交代。「与えられたデッキで戦う」「ライフ20000」「タッグ戦」「強くなった敵」。</p></div>
+      <div class="mode"><h3>オンラインバトル</h3><p>ほかのプレイヤーとリアルタイムで対戦。勝ち進むとバッジがもらえる。</p></div>
       <div class="mode"><h3>フレンドとバトル</h3><p>部屋を作ってコードで対戦。フレンドとの勝ち負けが残るフレンドランク、観戦もある。</p></div>
     </div>
     <div class="extra">
